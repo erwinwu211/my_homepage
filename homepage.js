@@ -1,5 +1,5 @@
 const byId = id => document.getElementById(id);
-const firstNews = 3;
+const firstNews = 10;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
