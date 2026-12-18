@@ -1,336 +1,76 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-  <!-- Google tag (gtag.js) -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erwin Wu — Institute of Science Tokyo</title>
+  <meta name="author" content="Erwin Wu">
+  <meta name="description" content="Erwin Wu, Associate Professor at Institute of Science Tokyo. Selected research in human–computer interaction, machine learning, 3D vision, and XR for learning physical skills.">
+  <link rel="canonical" href="https://erwinwu.com/">
+  <link rel="icon" type="image/png" href="images/erwin.png">
+  <link rel="stylesheet" href="stylesheet.css?v=20261218">
+  <script src="homepage.js?v=20261218" defer></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-C479BXJSQS"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-C479BXJSQS');
   </script>
-
-    <title>Erwin Wu - ScienceTokyo</title>
-
-    <meta name="author" content="Erwin Wu">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=teaser-crops-20261029">
-    
-  </head>
-
-  <body>
-    <!-- Navigation Banner -->
-    <nav class="top-nav" style="background-color: #000000 !important; color: white !important;">
-      <div class="nav-container">
-        <div class="nav-brand" style="color: white !important;">Erwin Wu</div>
-        <div class="nav-links">
-          <a href="#news" class="nav-link" style="color: white !important;">News</a>
-          <a href="#research" class="nav-link" style="color: white !important;">Research</a>
-          <a href="#miscellanea" class="nav-link" style="color: white !important;">Miscellanea</a>
-        </div>
-      </div>
+</head>
+<body id="top">
+  <header>
+    <h1 id="about-title">Erwin Wu</h1>
+    <nav aria-label="Main">
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
     </nav>
+  </header>
 
-    <table style="width:100%;max-width:1000px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:37%;max-width:37%">
-                <img style="width:100%;max-width:100%;object-fit: cover; border-radius: 25%;" alt="profile photo" src="images/erwin.png">
-              </td>
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p id="about-title" class="name" style="text-align: center;"></p>
-                <div id="about-bio"></div>
-                <p id="about-links" style="text-align:center"></p>
-              </td>
-            </tr>
-          </tbody></table>
-          
-        <table id="news" class="first-section-header" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:0px;width:100%;vertical-align:middle">
-              <h2>News</h2>
-            </td>
-          </tr>
-        </tbody></table>
+  <main>
+    <section id="about" aria-label="About Erwin Wu">
+      <img class="portrait" src="images/erwin.png" width="634" height="685" alt="Erwin Wu with a dog on campus in autumn">
+      <div class="intro">
+        <div id="about-bio">
+          <p>I’m an Associate Professor in the <a href="https://interactive-intelligence-lab.github.io/lab-homepage/index.html">Interactive Intelligence Lab</a> at <a href="https://www.isct.ac.jp/en">Institute of Science Tokyo</a>.</p>
+        </div>
+        <div id="about-links">
+          <a href="mailto:erwin.w.eb65@m.isct.ac.jp">Email</a>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=bS_o0bcAAAAJ">Google Scholar</a>
+          <a href="https://www.linkedin.com/in/erwin-wu-9729a5164/">LinkedIn</a>
+        </div>
+        <details id="background" hidden>
+          <summary>Background</summary>
+        </details>
+      </div>
+    </section>
 
-          <table class="news_table section-content" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody id="news-body">
-          </tbody></table>
-          
-          <div style="text-align: center; margin-top: 15px;">
-            <a href="javascript:void(0)" class="show-more-link" onclick="toggleNews()">Show All</a>
-          </div>
+    <section id="news" aria-labelledby="news-title">
+      <div class="section-heading">
+        <h2 id="news-title">News</h2>
+        <button type="button" id="news-toggle" aria-controls="news-body" aria-expanded="false" hidden>All news</button>
+      </div>
+      <ul id="news-body"></ul>
+    </section>
 
-        <table id="research" class="section-header" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:0px;width:100%;vertical-align:middle">
-              <h2> Selected Research</h2>
-            </td>
-          </tr>
-        </tbody></table>
-        <p> For a full list, please check my <a href="https://scholar.google.com/citations?hl=en&user=bS_o0bcAAAAJ">Google Scholar</a>.
-        </p>
+    <section id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <h2 id="research-title">Selected research</h2>
+        <a class="external" href="https://scholar.google.com/citations?hl=en&amp;user=bS_o0bcAAAAJ">Full list</a>
+      </div>
+      <div id="publications-body"></div>
+      <noscript><p><a href="https://scholar.google.com/citations?hl=en&amp;user=bS_o0bcAAAAJ">View my publications on Google Scholar</a></p></noscript>
+    </section>
+  </main>
 
-    <table class="section-content" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody id="publications-body">
-          </tbody></table>
+  <footer>
+    <span>Original template by <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a></span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 
-          
-					<table id="miscellanea" class="section-header" style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:0px;"><tbody>
-            <tr>
-              <td>
-                <h2>Miscellanea</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table class="section-content" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            
-           
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #fcb97d;">
-								 <h2>Awards</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <strong>Best Paper Award</strong>, <a href="#avatardit">Avatar-DiT</a>, ECCV 2026 Workshop on <a href="https://interactive-intelligence-lab.github.io/eccv26-aiw-page/">Agent in World: Living Worlds with Interactive Agents</a>, 2026
-                <br>
-                AIP Network Director Award, 6th JST CREST AIP Challenge Program, 2022
-                <br>
-                Seiichi Tejima Research Award, Tokyo Institute of Technology, 2021
-                <br>
-                AIP Network Director Award, 6th JST CREST AIP Challenge Program, 2021
-                <br>
-                Graduation with Honor: Excellent Undergraduate Graduates, Shanghai Jiao Tong University, 2017
-                <br>
-                Outstanding Exchange Student of Study in Kyoto Program, Ritsumeikan University, 2016
-                <br>
-                Excellent International Student Award, Shanghai Jiao Tong University, 2015
-              </td>
-            </tr>
-
-
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #aaba9e;">
-								 <h2>Invited Talks</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                <a>Invited Talk about AIGC for Digital Human, Huawei Cloud, 2024</a><br>
-				        <a>Invited Talk about BackHandPose at Miraikan, JSPS, 2022</a><br>
-				        <a>Invited Talk about SolePoser, JST AIP Challenge, 2022</a><br>
-				      </td>
-            </tr>
-
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #c6b89e;">
-								 <h2>Academic Service</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                Session Chair, CHI 2025, 2023; SIGGRAPH Asia 2023; 
-                <br>
-                Poster Chair, MVA 2023, 2025;
-                <br>
-                Area Chair, CHI 2025;
-                <br>
-                Reviewer for Journal: TMM, TVCG, CVIU  
-                <br>
-                Reviewer for Conference: NeurIPS, CVPR, ICCV, ECCV, ACM MM, CHI, UIST, ISMAR, IEEE VR, SIGGRAPH 
-              </td>
-            </tr>
-						
-						
-           
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #edd892;">
-								 <h2>Patent</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                US Patent App. 63/089.139.
-                <br>
-                US Patent App. 68/084.140. (under review)
-                <br>
-                JP Patent JP2022062672A 
-                <br>
-                JP Patent JP2022172499A  
-                <br>
-              </td>
-            </tr>
-            
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:right;font-size:small;">
-                  This website use the awesome template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>. 
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-        </td>
-      </tr>
-    </table>
-
-    <!-- Image overlay -->
-    <div id="img-overlay" class="img-overlay" onclick="closeOverlay()">
-      <img id="img-overlay-content" src="">
-    </div>
-
-    <script>
-      function openOverlay(src) {
-        var overlay = document.getElementById('img-overlay');
-        document.getElementById('img-overlay-content').src = src;
-        overlay.style.display = 'flex';
-      }
-
-      function closeOverlay() {
-        document.getElementById('img-overlay').style.display = 'none';
-      }
-      const NEWS_VISIBLE_COUNT = 10;
-
-      function toggleNews() {
-        const newsTable = document.querySelector('.news_table');
-        const link = document.querySelector('.show-more-link');
-        if (newsTable.classList.contains('news_expanded')) {
-          newsTable.classList.remove('news_expanded');
-          link.textContent = 'Show All';
-        } else {
-          newsTable.classList.add('news_expanded');
-          link.textContent = 'Show less';
-        }
-      }
-
-      function renderAbout(about) {
-        if (about.title) {
-          document.getElementById('about-title').textContent = about.title;
-        }
-        var bio = document.getElementById('about-bio');
-        (about.bio || []).forEach(function(paragraph) {
-          var p = document.createElement('p');
-          p.innerHTML = paragraph;
-          bio.appendChild(p);
-        });
-        var linksEl = document.getElementById('about-links');
-        var parts = (about.links || []).map(function(link) {
-          var attrs = 'href="' + link.url + '"';
-          if (link.target) attrs += ' target="' + link.target + '"';
-          if (link.wrap) attrs += ' class="wrap"';
-          return '<a ' + attrs + '>' + link.label + '</a>';
-        });
-        linksEl.innerHTML = parts.join(' &nbsp;/&nbsp; ');
-      }
-
-      function renderNews(newsItems) {
-        const tbody = document.getElementById('news-body');
-        newsItems.forEach(function(item, i) {
-          const tr = document.createElement('tr');
-          if (i >= NEWS_VISIBLE_COUNT) tr.className = 'news_hidden';
-          tr.innerHTML =
-            '<td class="news_date">' + item.date + '</td>' +
-            '<td class="news_content">' + item.content + '</td>';
-          tbody.appendChild(tr);
-        });
-      }
-
-      function renderAuthor(author) {
-        if (author.is_me) {
-          return '<strong class="wrap">' + author.name + '</strong>';
-        }
-        if (author.url && author.url !== '#' && author.url !== '') {
-          return '<a class="wrap" target="_blank" href="' + author.url + '">' + author.name + '</a>';
-        }
-        return '<span class="wrap">' + author.name + '</span>';
-      }
-
-      function renderLinks(links) {
-        if (!links) return '';
-        var parts = [];
-        if (links.project) {
-          parts.push('<a class="wrap" target="_blank" href="' + links.project + '"><i class="fa fa-globe"></i> Project Page</a>');
-        }
-        if (links.paper) {
-          parts.push('<a class="wrap" target="_blank" href="' + links.paper + '"><i class="fa fa-file-pdf"></i> Paper</a>');
-        } else {
-          parts.push('<span class="wrap"><i class="fa fa-file-pdf"></i> Paper</span>');
-        }
-        if (links.code) {
-          parts.push('<a class="wrap" target="_blank" href="' + links.code + '"><i class="fab fa-github"></i> Code</a>');
-        }
-        if (links.video) {
-          parts.push('<a class="wrap" target="_blank" href="' + links.video + '"><i class="fab fa-youtube"></i> Video</a>');
-        }
-        return parts.join(' | ');
-      }
-
-      function renderPublications(pubs) {
-        var tbody = document.getElementById('publications-body');
-        pubs.forEach(function(pub) {
-          var tr = document.createElement('tr');
-          tr.className = 'paper_entry';
-          tr.id = pub.id;
-
-          var authors = pub.authors.map(renderAuthor).join(', ');
-
-          var venueHTML = '<span class="paper_conf">' + pub.venue + '</span>, <span class="paper_year">' + pub.year + '</span>';
-          if (pub.award) {
-            venueHTML += ' <span class="paper_award">(' + pub.award + ')</span>';
-          }
-
-          tr.innerHTML =
-            '<td class="paper_tb">' +
-              '<div class="tb_one"><div class="tb_two">' +
-                '<img src="' + pub.image + '" class="paper_img" onclick="openOverlay(this.src)">' +
-              '</div></div>' +
-            '</td>' +
-            '<td class="paper_details">' +
-              '<strong class="wrap">' + pub.title + '</strong><br>' +
-              authors + '<br>' +
-              venueHTML + '<br>' +
-              renderLinks(pub.links) +
-            '</td>';
-
-          tbody.appendChild(tr);
-        });
-      }
-
-      // Load data and render
-      document.addEventListener('DOMContentLoaded', function() {
-        fetch('data/about.json')
-          .then(function(r) { return r.json(); })
-          .then(renderAbout);
-
-        fetch('data/news.json?v=dates-20261029')
-          .then(function(r) { return r.json(); })
-          .then(renderNews);
-
-        fetch('data/publications.json?v=vrst-20261116')
-          .then(function(r) { return r.json(); })
-          .then(renderPublications);
-
-        // Smooth scrolling for navigation links
-        var navLinks = document.querySelectorAll('.nav-link');
-        navLinks.forEach(function(link) {
-          link.addEventListener('click', function(e) {
-            e.preventDefault();
-            var targetId = this.getAttribute('href').substring(1);
-            var targetElement = document.getElementById(targetId);
-            if (targetElement) {
-              var offsetTop = targetElement.offsetTop - 80;
-              window.scrollTo({ top: offsetTop, behavior: 'smooth' });
-            }
-          });
-        });
-      });
-    </script>
-  </body>
+  <dialog id="preview" aria-label="Research image">
+    <form method="dialog"><button aria-label="Close preview" autofocus>×</button></form>
+    <img alt="">
+  </dialog>
+</body>
 </html>

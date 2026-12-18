@@ -1,5 +1,96 @@
 [
   {
+    "id": "slopear",
+    "title": "SlopeAR: AR Visualization for Foot-Pressure Training on Ski Slopes",
+    "authors": [
+      {"name": "Yuki Tabei", "url": "", "affiliations": [1]},
+      {"name": "Chen-Chieh Liao", "url": "https://liaochenchieh.com/", "affiliations": [1]},
+      {"name": "Yichen Peng", "url": "https://puckikk1202.github.io/", "affiliations": [1]},
+      {"name": "Hideki Koike", "url": "https://www.vogue.cs.titech.ac.jp/koike", "affiliations": [1]},
+      {"name": "Erwin Wu", "url": "", "is_me": true, "affiliations": [1]}
+    ],
+    "affiliations": [
+      "Institute of Science Tokyo"
+    ],
+    "venue": "IEEE VR",
+    "year": 2027,
+    "summary": "Skiers follow augmented reality trails showing how an expert shifts weight between feet, then compare their own foot pressure after each run.",
+    "image": "images/slopear.webp",
+    "links": {}
+  },
+  {
+    "id": "slopevoice",
+    "title": "SlopeVoice: Vision-Language-Action Trajectory Planning and Continuous Spoken Guidance for Skiers with Visual Impairments",
+    "authors": [
+      {"name": "Toshihiro Hirano", "url": "https://toshihirano.com/", "affiliations": [1]},
+      {"name": "Chen-Chieh Liao", "url": "https://liaochenchieh.com/", "affiliations": [1]},
+      {"name": "Yichen Peng", "url": "https://puckikk1202.github.io/", "affiliations": [1]},
+      {"name": "Hideki Koike", "url": "https://www.vogue.cs.titech.ac.jp/koike", "affiliations": [1]},
+      {"name": "Erwin Wu", "url": "", "is_me": true, "affiliations": [1]}
+    ],
+    "affiliations": [
+      "Institute of Science Tokyo"
+    ],
+    "venue": "CHI",
+    "year": 2027,
+    "summary": "SlopeVoice uses the skier’s view and insole sensors to plan turns and provide continuous spoken directions for skiers with visual impairments.",
+    "image": "images/slopevoice.webp",
+    "links": {}
+  },
+  {
+    "id": "scapulearn",
+    "title": "ScapuLearn: Exploring Scapular Kinematics in Professional Pianists and Multimodal Feedback Strategies",
+    "authors": [
+      {"name": "Kyungyeon Lee", "url": "", "affiliations": [1]},
+      {"name": "Ziyue Piao", "url": "", "affiliations": [2]},
+      {"name": "Masato Hirano", "url": "", "affiliations": [3]},
+      {"name": "Sachiko Shiotani", "url": "", "affiliations": [3]},
+      {"name": "Momoko Shioki", "url": "", "affiliations": [3]},
+      {"name": "Yuki Ogasawara", "url": "", "affiliations": [3]},
+      {"name": "Erwin Wu", "url": "", "is_me": true, "affiliations": [4]},
+      {"name": "Yichen Peng", "url": "https://puckikk1202.github.io/", "affiliations": [4]},
+      {"name": "Jun Nishida", "url": "", "affiliations": [1]},
+      {"name": "Shinichi Furuya", "url": "https://www.neuropiano.net/", "affiliations": [3]}
+    ],
+    "affiliations": [
+      "University of Maryland, College Park",
+      "McGill University",
+      "Sony Computer Science Laboratories",
+      "Institute of Science Tokyo"
+    ],
+    "venue": "CHI",
+    "year": 2027,
+    "summary": "ScapuLearn tracks shoulder blade motion with a sensor shirt and gives pianists feedback between takes through text, diagrams, or vibration.",
+    "image": "images/scapulearn.webp",
+    "links": {}
+  },
+  {
+    "id": "pianoshouldersense",
+    "title": "PianoShoulderSense: Exploring Context-Appropriate Multi-Level Representations via Wearable-Free Shoulder Sensing for Piano Performance",
+    "authors": [
+      {"name": "Ruofan Liu", "url": "https://ruofanliu0129.github.io/Resume/", "affiliations": [1, 2]},
+      {"name": "Momoko Shioki", "url": "", "affiliations": [1]},
+      {"name": "Ryo Nakabayashi", "url": "", "affiliations": [1]},
+      {"name": "Yuki Ogasawara", "url": "", "affiliations": [1]},
+      {"name": "Sachiko Shiotani", "url": "", "affiliations": [1]},
+      {"name": "Hayato Nishioka", "url": "https://www.sonycsl.co.jp/en/people/hayato-nishioka/", "affiliations": [1]},
+      {"name": "Yichen Peng", "url": "https://puckikk1202.github.io/", "affiliations": [2]},
+      {"name": "Chen-Chieh Liao", "url": "https://liaochenchieh.com/", "affiliations": [2]},
+      {"name": "Hideki Koike", "url": "https://www.vogue.cs.titech.ac.jp/koike", "affiliations": [2]},
+      {"name": "Erwin Wu", "url": "", "is_me": true, "affiliations": [2]},
+      {"name": "Shinichi Furuya", "url": "https://www.neuropiano.net/", "affiliations": [1]}
+    ],
+    "affiliations": [
+      "Sony Computer Science Laboratories",
+      "Institute of Science Tokyo"
+    ],
+    "venue": "CHI",
+    "year": 2027,
+    "summary": "Using a depth camera and keystrokes, PianoShoulderSense estimates shoulder motion and shows it on body surfaces and simplified anatomical models.",
+    "image": "images/pianoshouldersense.webp",
+    "links": {}
+  },
+  {
     "id": "pianocc",
     "title": "PianoCC: A Multimodal Dataset for Piano Coaching from Seat Pressure",
     "authors": [
