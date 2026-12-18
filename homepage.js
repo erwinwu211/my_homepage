@@ -92,9 +92,6 @@ function byline(pub) {
       : author.url && author.url !== '#' ? link(author.name, author.url)
       : element('span', null, author.name);
     entry.append(name);
-    if (pub.affiliations?.length > 1 && author.affiliations?.length) {
-      entry.append(element('sup', null, author.affiliations.join(',')));
-    }
     if (index < pub.authors.length - 1) entry.append(',');
     if (index) authors.append(' ');
     authors.append(entry);
@@ -102,25 +99,9 @@ function byline(pub) {
   return authors;
 }
 
-function detailsFor(pub) {
-  const details = element('details', 'paper-info');
-  details.append(element('summary', null, 'Study details'));
-  if (pub.summary) details.append(element('p', null, pub.summary));
-  if (pub.affiliations?.length) {
-    const affiliations = element('p', 'affiliations');
-    pub.affiliations.forEach((name, index) => {
-      if (index) affiliations.append(' · ');
-      if (pub.affiliations.length > 1) affiliations.append(element('sup', null, String(index + 1)));
-      affiliations.append(name);
-    });
-    details.append(affiliations);
-  }
-  return details;
-}
-
 function renderResearch(publications) {
   const container = byId('publications-body');
-  const resources = {project: 'Project', paper: 'Paper', code: 'Code', video: 'Video'};
+  const resources = {paper: 'Paper', project: 'Project Page', code: 'Code', video: 'Video'};
   for (const pub of publications) {
     const article = element('article', pub.summary ? 'study' : '');
     article.id = pub.id;
@@ -128,12 +109,16 @@ function renderResearch(publications) {
     const venue = element('p', 'venue', pub.venue + ' ' + pub.year);
     if (pub.award) venue.append(element('span', 'award', pub.award));
     info.append(venue, element('h3', null, pub.title), byline(pub));
-    if (pub.summary || pub.affiliations) info.append(detailsFor(pub));
     const links = element('div', 'resources');
     for (const [key, label] of Object.entries(resources)) {
-      if (pub.links?.[key]) links.append(link(label, pub.links[key], 'external'));
+      const url = pub.links?.[key]?.trim();
+      if (url && url !== '#') {
+        links.append(link(label, url, 'external'));
+      } else if (key === 'paper' || key === 'project') {
+        links.append(element('span', null, label));
+      }
     }
-    if (links.childElementCount) info.append(links);
+    info.append(links);
     article.append(thumbnail(pub), info);
     container.append(article);
   }

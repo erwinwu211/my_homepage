@@ -56,7 +56,7 @@ nav a:hover, .authors a:hover { color: var(--accent); }
 #about-bio p:first-child { font-size: 1.23rem; line-height: 1.5; color: var(--ink); }
 #about-bio a { font-weight: 500; }
 p + p { margin-top: .7rem; }
-#about-links, #background, .section-heading > :last-child, .resources, .paper-info {
+#about-links, #background, .section-heading > :last-child, .resources {
   font-size: .93rem;
   font-weight: 500;
 }
@@ -124,14 +124,10 @@ h3 {
 }
 .authors { color: var(--muted); font-size: .94rem; }
 .authors > span { white-space: nowrap; }
-.authors sup { display: none; }
-article:has(.paper-info[open]) .authors sup { display: inline; }
 .authors strong { color: var(--ink); }
 .authors a { color: inherit; text-decoration: underline; text-decoration-color: #cdd4d2; text-underline-offset: .18em; }
-sup { font-size: .68em; line-height: 0; }
-.resources, .paper-info { margin-top: .6rem; }
-.affiliations { color: var(--muted); font-size: .88rem; }
-.affiliations sup { margin-right: .16em; }
+.resources { margin-top: .6rem; row-gap: .25rem; }
+.resources > span { color: #000; }
 footer { padding: 1.9rem 0 3.2rem; font-size: .85rem; color: var(--muted); }
 
 /* Native image viewer */
@@ -148,7 +144,7 @@ dialog button { position: absolute; top: 0; right: 0; color: white; font: 2rem/1
   .portrait { width: 27%; margin: .24rem 0 .6rem 1.2rem; float: right; }
   #about-bio { font-size: 1rem; }
   #about-bio p:first-child { font-size: 1.1rem; }
-  #about-links, .resources { gap: 1rem; }
+  #about-links, .resources { column-gap: 1rem; }
   h2 { font-size: 1.7rem; }
   .section-heading { margin-top: 2rem; }
   #news-body li { grid-template-columns: 4.7rem 1fr; font-size: .94rem; gap: .7rem; padding: .4rem 0; }
