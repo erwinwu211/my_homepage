@@ -123,7 +123,7 @@ function renderResearch(publications) {
 
 async function loadData(file, render, fallback) {
   try {
-    const response = await fetch('data/' + file + '.json?v=20261218');
+    const response = await fetch('data/' + file + '.json?v=20261218-5');
     if (!response.ok) throw new Error(response.statusText);
     render(await response.json());
   } catch (error) {
