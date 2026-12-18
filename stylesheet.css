@@ -20,9 +20,9 @@ body {
 body:has(dialog[open]) { overflow: hidden; }
 :where(h1, h2, h3, p, ul) { margin: 0; padding: 0; }
 :where(section, article, #about-bio) { scroll-margin-top: 1.25rem; }
-a, button, summary { color: var(--accent); cursor: pointer; text-decoration: none; }
+a, button { color: var(--accent); cursor: pointer; text-decoration: none; }
 button { background: none; border: none; padding: 0; font: inherit; }
-a:hover, button:not(.thumbnail):hover, summary:hover { text-decoration: underline; text-underline-offset: .2em; }
+a:hover, button:not(.thumbnail):hover { text-decoration: underline; text-underline-offset: .2em; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .external::after { content: "↗"; font: 1em/1 "Segoe UI Symbol", sans-serif; margin-left: .22em; }
 h1, h2 { font: 400 2rem/1.15 var(--display); letter-spacing: -.035em; color: var(--ink); }
@@ -56,15 +56,13 @@ nav a:hover, .authors a:hover { color: var(--accent); }
 #about-bio p:first-child { font-size: 1.23rem; line-height: 1.5; color: var(--ink); }
 #about-bio a { font-weight: 500; }
 p + p { margin-top: .7rem; }
-#about-links, #background, .section-heading > :last-child, .resources {
+#about-links, .section-heading > :last-child, .resources {
   font-size: .93rem;
   font-weight: 500;
 }
 #about-links { margin-top: 1rem; align-items: center; }
-#background { margin-top: .55rem; }
-summary { display: flex; align-items: center; width: fit-content; gap: .38rem; list-style: none; }
-summary::-webkit-details-marker { display: none; }
-summary::after, #news-toggle::after {
+#background:not(:empty) { margin-top: .7rem; }
+#news-toggle::after {
   content: "";
   border: solid currentColor;
   border-width: 0 1.5px 1.5px 0;
@@ -73,10 +71,9 @@ summary::after, #news-toggle::after {
   display: inline-block;
   transform: translateY(-.09rem) rotate(45deg);
 }
-details[open] summary::after, #news-toggle[aria-expanded=true]::after {
+#news-toggle[aria-expanded=true]::after {
   transform: translateY(.09rem) rotate(225deg);
 }
-details p { font-weight: 400; margin-top: .55rem; }
 
 /* News */
 .section-heading {

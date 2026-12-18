@@ -27,13 +27,10 @@ function renderAbout(about) {
   byId('about-title').textContent = about.title;
   byId('about-bio').replaceChildren();
   paragraphs(byId('about-bio'), about.bio);
+  paragraphs(byId('background'), about.background || []);
   byId('about-links').replaceChildren(...about.links.map(item =>
     link(item.label, item.url, item.url.startsWith('https:') ? 'external' : 'email')
   ));
-  if (about.background?.length) {
-    paragraphs(byId('background'), about.background);
-    byId('background').hidden = false;
-  }
 }
 
 function renderNews(news) {
